@@ -5,4 +5,5 @@ Welcome to the springExercise wiki!
 [Best Practice for Exception Handling In Spring Boot](https://dzone.com/articles/best-practice-for-exception-handling-in-spring-boo)
 
 **Building REST services with Spring**  
-[Building REST services with Spring](https://spring.io/guides/tutorials/rest/)
+[Building REST services with Spring](https://spring.io/guides/tutorials/rest/)  
+[spring-boot-java-tutorial-build-a-crud-api](https://auth0.com/blog/spring-boot-java-tutorial-build-a-crud-api/)
