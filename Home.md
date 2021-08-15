@@ -8,5 +8,5 @@ Welcome to the springExercise wiki!
 [Building REST services with Spring](https://spring.io/guides/tutorials/rest/)  
 [spring-boot-java-tutorial-build-a-crud-api](https://auth0.com/blog/spring-boot-java-tutorial-build-a-crud-api/)
 
-**spring-data-jpa-generate-db-schema**
+**spring-data-jpa-generate-db-schema**  
 [spring-data-jpa-generate-db-schema](https://www.baeldung.com/spring-data-jpa-generate-db-schema)
